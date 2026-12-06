@@ -1,0 +1,18 @@
+{
+  "application_type" : "native",
+  "client_id" : "https://orta.io/ortodos/oauth-client-metadata.json",
+  "client_name" : "Ortodos",
+  "dpop_bound_access_tokens" : true,
+  "grant_types" : [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "redirect_uris" : [
+    "io.orta:/ortodos/oauth"
+  ],
+  "response_types" : [
+    "code"
+  ],
+  "scope" : "atproto space:at.todos.personalSpace?manage=create space:at.todos.personalSpace space:at.todos.sharedSpace?authority=*",
+  "token_endpoint_auth_method" : "none"
+}
